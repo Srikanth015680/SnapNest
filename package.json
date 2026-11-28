@@ -1,0 +1,47 @@
+{
+  "name": "SnapNest",
+  "version": "1.0.0",
+  "description": "Social media backend built with Node.js, Express, MongoDB and AWS S3",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "aws-s3",
+    "social-media",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "aws-sdk": "^2.1693.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "multer": "^2.5.0",
+    "multer-s3": "^3.0.1",
+    "resend": "^6.41.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.1.4",
+    "vitest": "^4.0.0"
+  }
+}
