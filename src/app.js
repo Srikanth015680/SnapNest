@@ -6,7 +6,6 @@ import swaggerUi from "swagger-ui-express";
 import userRoutes from "./routes/userRoutes.js";
 import postRoutes from "./routes/postRoutes.js";
 import commentRoutes from "./routes/commentRoutes.js";
-
 import swaggerSpec from "./config/swagger.js";
 
 const app = express();
@@ -18,6 +17,7 @@ app.use(cookieParser());
 
 // Health check
 app.get("/ping", (req, res) => {
+   
     return res.status(200).json({
         success: true,
         message: "Server is running"
