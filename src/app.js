@@ -7,7 +7,7 @@ import userRoutes from "./routes/userRoutes.js";
 import postRoutes from "./routes/postRoutes.js";
 import commentRoutes from "./routes/commentRoutes.js";
 import swaggerSpec from "./config/swagger.js";
-
+import ip from "ip"
 const app = express();
 
 // Middleware
@@ -17,10 +17,10 @@ app.use(cookieParser());
 
 // Health check
 app.get("/ping", (req, res) => {
-   
+   const ipp=ip.address()
     return res.status(200).json({
         success: true,
-        message: "Server is running"
+        message: "Server is running "+ ipp
     });
 });
 
