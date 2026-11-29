@@ -107,3 +107,4 @@ export const userExists = async (email) => {
 export const countUsers = async () => {
     return await User.countDocuments();
 };
+  
